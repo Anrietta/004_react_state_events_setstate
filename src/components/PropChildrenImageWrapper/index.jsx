@@ -1,4 +1,5 @@
 import React from 'react'
+import PropTypes from 'prop-types'
 import styles from './ImageWrapper.module.sass'
 
 // всі пропси як параметри ми витягуємо якщо вони нам потрібні на місці, 
@@ -10,7 +11,7 @@ function ImageWrapper({width, height, children, ...restProps}) {
         width,  // = width:width - форма скороченого запису якщо назви однакові ключа і змінної властивості можна просто прописати одинм словом
         height,  // = height:height
     }
-    console.log(restProps);  //  {title='image' tabIndex={1}}
+    // console.log(restProps);  //  {title='image' tabIndex={1}}
 
     // {...restProps} - прокидання пропсів
     // ми збираємо всі атрибути які не потрібно явно вказувати в рестПропси і в атрибутах же їх
@@ -23,6 +24,26 @@ function ImageWrapper({width, height, children, ...restProps}) {
   return (
     <div style={wrapperDimentions} className={styles.imageContainer} {...restProps}>{children}</div>
   )
+}
+
+// додаємо дефолтні значення до нашого компонента на випадок якщо деякі пропси не будуть передані
+// Дефолтні значення встановлюються лише для необовязкових пропсів (ті що немають властивість isRequired
+// в propTypes компонента)
+ImageWrapper.defaultProps = {
+    width: '300px',
+    height: '200px',
+}
+
+// додаємо propTypes до нашого компонента для контролю типів даних що передаються
+// як параметри. 
+// 18 версія React була останньою версією яка підтримувала propTypes. З 19 версії
+// propTypes не підтримується React-ом, рекомендовано використовувати TypeScript замість propTypes і 
+// Щоб зробити проп обовязковим (якусь з його властивостей) додаємо до неї властивість
+// propTypes isRequired після вказування типу.
+ImageWrapper.propTypes = {
+    children: PropTypes.element.isRequired,
+    width: PropTypes.string,
+    height: PropTypes.string,
 }
 
 export default ImageWrapper

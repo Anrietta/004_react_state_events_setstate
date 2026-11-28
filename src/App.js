@@ -7,7 +7,11 @@ import ImageWrapper from './components/PropChildrenImageWrapper';
 
 function App () {
   return (
-    <ImageWrapper width='400px' height='300px' title='image' tabIndex={1}>
+    <ImageWrapper 
+      width={true} 
+      height='300px' 
+      title='image' 
+      tabIndex={1}>
       <img 
         src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlh0xz2IFyqw2rS-vba9NyWd1sBovXfN-pwo7gmZtpQA&s=10' 
         alt='nature'
