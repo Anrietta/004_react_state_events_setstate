@@ -1,5 +1,6 @@
 import './App.css';
-import ImageWrapper from './components/PropChildrenImageWrapper';
+import Calendar from './components/CalendarSelfPractice/index'
+// import ImageWrapper from './components/PropChildrenImageWrapper';
 // import LoginForm from './components/LoginForm/index.jsx';
 // import PropChildrenAnimalSliderRefactor from './components/PropChildrenAnimalSliderRefactoring/index.jsx'
 
@@ -7,16 +8,8 @@ import ImageWrapper from './components/PropChildrenImageWrapper';
 
 function App () {
   return (
-    <ImageWrapper 
-      width={true} 
-      height='300px' 
-      title='image' 
-      tabIndex={1}>
-      <img 
-        src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlh0xz2IFyqw2rS-vba9NyWd1sBovXfN-pwo7gmZtpQA&s=10' 
-        alt='nature'
-      />
-    </ImageWrapper>
+    <Calendar/>
+
   )
 }
 
