@@ -1,5 +1,5 @@
 import './App.css';
-import ToggleComponent from './components/ToggleOpenCloseRenderPropSelfPract/index.jsx';
+import Context from './components/Context';
 // import Calendar from './components/CalendarSelfPractice/index'
 // import ImageWrapper from './components/PropChildrenImageWrapper';
 // import LoginForm from './components/LoginForm/index.jsx';
@@ -9,7 +9,7 @@ import ToggleComponent from './components/ToggleOpenCloseRenderPropSelfPract/ind
 
 function App () {
   return (
-    <ToggleComponent/>
+    <Context/>
 
   )
 }
