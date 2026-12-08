@@ -1,5 +1,6 @@
 import './App.css';
-import Calendar from './components/CalendarSelfPractice/index'
+import ToggleComponent from './components/ToggleOpenCloseRenderPropSelfPract/index.jsx';
+// import Calendar from './components/CalendarSelfPractice/index'
 // import ImageWrapper from './components/PropChildrenImageWrapper';
 // import LoginForm from './components/LoginForm/index.jsx';
 // import PropChildrenAnimalSliderRefactor from './components/PropChildrenAnimalSliderRefactoring/index.jsx'
@@ -8,7 +9,7 @@ import Calendar from './components/CalendarSelfPractice/index'
 
 function App () {
   return (
-    <Calendar/>
+    <ToggleComponent/>
 
   )
 }
