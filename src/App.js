@@ -1,5 +1,6 @@
 import './App.css';
-import Context from './components/Context';
+import Index from './components/UserPageThemeSwitcherContext'
+// import Context from './components/Context';
 // import Calendar from './components/CalendarSelfPractice/index'
 // import ImageWrapper from './components/PropChildrenImageWrapper';
 // import LoginForm from './components/LoginForm/index.jsx';
@@ -9,7 +10,7 @@ import Context from './components/Context';
 
 function App () {
   return (
-    <Context/>
+    <Index/>
 
   )
 }
